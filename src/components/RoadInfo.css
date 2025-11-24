@@ -1,0 +1,190 @@
+.road-info {
+    height: 100%;
+    overflow-y: auto;
+    background: white;
+    padding: 20px;
+}
+
+.road-info-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+    color: #666;
+}
+
+.road-info-placeholder h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.road-info-header {
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.road-info-header h2 {
+    margin-bottom: 15px;
+    color: #1f2937;
+    font-size: 24px;
+}
+
+.road-badges {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.badge {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-operational {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.badge-partially_operational {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.badge-under_construction {
+    background-color: #dbeafe;
+    color: #1e40af;
+}
+
+.badge-closed {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.badge-international {
+    background-color: #ede9fe;
+    color: #6b21a8;
+}
+
+.badge-national {
+    background-color: #cffafe;
+    color: #0e7490;
+}
+
+.road-info-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.info-section {
+    background: #f9fafb;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #3b82f6;
+}
+
+.info-section h3 {
+    margin-bottom: 15px;
+    color: #1f2937;
+    font-size: 18px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.info-label {
+    font-size: 12px;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.info-value {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.info-section p {
+    line-height: 1.6;
+    color: #4b5563;
+    margin: 0;
+}
+
+.traffic-details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.traffic-item {
+    padding: 12px;
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+}
+
+.congestion-level {
+    margin-left: 10px;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.congestion-low {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.congestion-moderate {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.congestion-high {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.charts-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.chart-container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    height: 300px;
+}
+
+@media (max-width: 768px) {
+    .charts-section {
+        grid-template-columns: 1fr;
+    }
+
+    .chart-container {
+        height: 250px;
+    }
+}

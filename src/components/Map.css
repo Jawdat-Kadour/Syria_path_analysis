@@ -1,0 +1,35 @@
+.map-container {
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+
+.road-popup {
+    min-width: 200px;
+}
+
+.road-popup h3 {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.road-popup p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.road-popup button {
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.road-popup button:hover {
+    background-color: #2563eb;
+}
